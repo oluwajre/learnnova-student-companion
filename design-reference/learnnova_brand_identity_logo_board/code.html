@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnNova — Brand Identity &amp; Logo Board</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-indigo': '#5146E5',
+        'fresh-teal': '#19B5A5',
+        'warm-amber': '#FFB547',
+        'coral-pink-brand': '#FF718D',
+        'soft-cloud': '#F7F8FC',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#3725CD',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5146E5',
+        'light-on-primary-container': '#DBD8FF',
+        'light-secondary': '#006A60',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#74F8E6',
+        'light-on-secondary-container': '#007166',
+        'light-tertiary': '#664100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#865700',
+        'light-on-tertiary-container': '#FFD6A2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F8FC',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F7F8FC',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E4E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-coral-pink': '#AA304E',
+        'light-on-coral-pink': '#FFFFFF',
+        'light-coral-pink-container': '#FFD9DD',
+        'light-on-coral-pink-container': '#400013',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#5146E5',
+        'dark-on-primary-container': '#DBD8FF',
+        'dark-secondary': '#54DBCA',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#00AE9E',
+        'dark-on-secondary-container': '#003A34',
+        'dark-tertiary': '#FFB955',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#865700',
+        'dark-on-tertiary-container': '#FFD6A2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#464555',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#4F43E3',
+        'dark-coral-pink': '#FFB2BC',
+        'dark-on-coral-pink': '#670024',
+        'dark-coral-pink-container': '#8A1638',
+        'dark-on-coral-pink-container': '#FFD9DD',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'progress-fill': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'progress-fill': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-gutter-lg">
+
+  <div class="max-w-4xl mx-auto flex flex-col gap-gutter-lg">
+
+    <!-- Header -->
+    <header class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+      <div>
+        <span class="font-label text-label-md text-light-primary uppercase tracking-wider">Brand Identity System</span>
+        <h1 class="font-display text-display-lg text-light-on-surface mt-gutter-xs">LearnNova</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Tagline: “Learn. Explore. Grow.” • Modern Educational + Playful + Professional</p>
+      </div>
+      <div class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <span class="w-2.5 h-2.5 rounded-full bg-fresh-teal"></span>
+        <span class="font-label text-label-md text-light-on-surface">K–12 &amp; Lifelong Learning</span>
+      </div>
+    </header>
+
+    <!-- Section 1: Primary Horizontal Logo (Light & Dark) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- Light Variant -->
+      <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-label text-label-md text-light-on-surface-variant">Primary Horizontal Logo — Light Background</span>
+        <div class="py-gutter-md flex items-center justify-center">
+          <div class="inline-flex items-center gap-3.5">
+            <!-- LearnNova Symbol -->
+            <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="LearnNova Symbol">
+              <!-- Open Book Pages forming upward horizon -->
+              <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#5146E5"></path>
+              <!-- Inner Page Highlight -->
+              <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#19B5A5"></path>
+              <!-- Orbital Horizon Arc -->
+              <path d="M18 19C24.5 13.5 39.5 13.5 46 19" stroke="#5146E5" stroke-width="3" stroke-linecap="round" opacity="0.35"></path>
+              <!-- Rising Nova Star -->
+              <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-display text-[30px] leading-none font-bold tracking-tight text-light-on-surface">
+                Learn<span class="text-electric-indigo">Nova</span>
+              </span>
+            </div>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant">Open book pages meet a rising nova star &amp; horizon arc.</p>
+      </div>
+
+      <!-- Dark Variant -->
+      <div class="bg-dark-surface-container-low rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-label text-label-md text-dark-on-surface-variant">Primary Horizontal Logo — Dark Background</span>
+        <div class="py-gutter-md flex items-center justify-center">
+          <div class="inline-flex items-center gap-3.5">
+            <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="LearnNova Symbol Dark">
+              <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#8681FF"></path>
+              <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#54DBCA"></path>
+              <path d="M18 19C24.5 13.5 39.5 13.5 46 19" stroke="#C3C0FF" stroke-width="3" stroke-linecap="round" opacity="0.5"></path>
+              <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+            </svg>
+            <span class="font-display text-[30px] leading-none font-bold tracking-tight text-dark-on-surface">
+              Learn<span class="text-dark-primary">Nova</span>
+            </span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-dark-on-surface-variant">High-contrast indigo &amp; teal tones for dark study mode.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Standalone Symbol, Compact Mark & Android App Icons -->
+    <section class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg">
+      <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-md">Standalone Symbol, Compact UI Mark &amp; Android Adaptive Icons</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md items-center">
+        <!-- Standalone Symbol -->
+        <div class="flex flex-col items-center gap-gutter-sm p-gutter-md rounded-DEFAULT bg-light-surface">
+          <svg width="56" height="56" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#5146E5"></path>
+            <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#19B5A5"></path>
+            <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+          </svg>
+          <span class="font-label text-label-md text-light-on-surface-variant">Standalone Symbol</span>
+        </div>
+
+        <!-- Compact UI Header Mark -->
+        <div class="flex flex-col items-center gap-gutter-sm p-gutter-md rounded-DEFAULT bg-light-surface">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+            <svg width="20" height="20" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#5146E5"></path>
+              <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#19B5A5"></path>
+              <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+            </svg>
+            <span class="font-display text-label-lg font-bold text-light-on-surface">LearnNova</span>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant">Compact UI Pill</span>
+        </div>
+
+        <!-- Android Adaptive Icon (Squircle) -->
+        <div class="flex flex-col items-center gap-gutter-sm p-gutter-md rounded-DEFAULT bg-light-surface">
+          <div class="w-16 h-16 rounded-[18px] bg-electric-indigo flex items-center justify-center shadow-md">
+            <svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#FFFFFF"></path>
+              <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#74F8E6"></path>
+              <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+            </svg>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant">Android Launcher</span>
+        </div>
+
+        <!-- Android Adaptive Icon (Circle) -->
+        <div class="flex flex-col items-center gap-gutter-sm p-gutter-md rounded-DEFAULT bg-light-surface">
+          <div class="w-16 h-16 rounded-full bg-light-surface-container-lowest border-2 border-light-outline-variant flex items-center justify-center shadow-sm">
+            <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 46V24C10 21.8 11.8 20.2 14 20.6C21.2 21.9 27.6 25.4 32 30.2C36.4 25.4 42.8 21.9 50 20.6C52.2 20.2 54 21.8 54 24V46C54 47.9 52.3 49.3 50.4 48.9C43.2 47.5 36.8 49.2 32 53C27.2 49.2 20.8 47.5 13.6 48.9C11.7 49.3 10 47.9 10 46Z" fill="#5146E5"></path>
+              <path d="M32 30.2V53C36.8 49.2 43.2 47.5 50.4 48.9C52.3 49.3 54 47.9 54 46V24C54 21.8 52.2 20.2 50 20.6C42.8 21.9 36.4 25.4 32 30.2Z" fill="#19B5A5"></path>
+              <path d="M32 6L34.7 13.3L42 16L34.7 18.7L32 26L29.3 18.7L22 16L29.3 13.3L32 6Z" fill="#FFB547"></path>
+            </svg>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant">Circle Mask</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Color Palette & Typography -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- Palette -->
+      <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Brand Colour System</h2>
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md p-2 rounded-DEFAULT bg-light-surface">
+            <div class="w-10 h-10 rounded-sm bg-electric-indigo shrink-0"></div>
+            <div class="flex-1"><div class="font-label text-label-lg">Electric Indigo</div><div class="font-mono text-label-sm text-light-on-surface-variant">#5146E5 • Primary Brand &amp; Focus</div></div>
+          </div>
+          <div class="flex items-center gap-gutter-md p-2 rounded-DEFAULT bg-light-surface">
+            <div class="w-10 h-10 rounded-sm bg-fresh-teal shrink-0"></div>
+            <div class="flex-1"><div class="font-label text-label-lg">Fresh Teal</div><div class="font-mono text-label-sm text-light-on-surface-variant">#19B5A5 • Progress &amp; Mastery</div></div>
+          </div>
+          <div class="flex items-center gap-gutter-md p-2 rounded-DEFAULT bg-light-surface">
+            <div class="w-10 h-10 rounded-sm bg-warm-amber shrink-0"></div>
+            <div class="flex-1"><div class="font-label text-label-lg">Warm Amber</div><div class="font-mono text-label-sm text-light-on-surface-variant">#FFB547 • Streaks &amp; Nova Spark</div></div>
+          </div>
+          <div class="flex items-center gap-gutter-md p-2 rounded-DEFAULT bg-light-surface">
+            <div class="w-10 h-10 rounded-sm bg-coral-pink-brand shrink-0"></div>
+            <div class="flex-1"><div class="font-label text-label-lg">Coral Pink</div><div class="font-mono text-label-sm text-light-on-surface-variant">#FF718D • Secondary Accents</div></div>
+          </div>
+          <div class="flex items-center gap-gutter-md p-2 rounded-DEFAULT bg-light-surface">
+            <div class="w-10 h-10 rounded-sm bg-soft-cloud border border-light-outline-variant shrink-0"></div>
+            <div class="flex-1"><div class="font-label text-label-lg">Soft Cloud &amp; Deep Slate</div><div class="font-mono text-label-sm text-light-on-surface-variant">#F7F8FC (Light) • #031427 (Dark)</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Typography & Usage -->
+      <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Typography &amp; Usage</h2>
+        <div class="flex flex-col gap-gutter-sm p-gutter-md rounded-DEFAULT bg-light-surface">
+          <div class="font-label text-label-sm text-light-primary">Display &amp; Headlines — Radio Canada Big</div>
+          <div class="font-display text-headline-lg text-light-on-surface">Aa Bb Cc • Learn. Explore. Grow.</div>
+          <div class="font-label text-label-sm text-light-secondary mt-gutter-xs">Body &amp; UI — Red Hat Text</div>
+          <div class="font-body text-body-md text-light-on-surface-variant">Clear, open letterforms engineered for long-form lesson notes and mobile quizzes.</div>
+          <div class="font-label text-label-sm text-light-on-surface-variant mt-gutter-xs">Equations &amp; Metrics — Fira Code</div>
+          <div class="font-mono text-mono-md text-light-on-surface">2x + 5 = 13  |  85% Mastery</div>
+        </div>
+        <div class="text-body-md text-light-on-surface-variant">
+          <strong class="text-light-on-surface">Logo Rules:</strong> Always spell <strong>LearnNova</strong> in PascalCase. Maintain clearspace equal to the star height around the symbol. Never stretch or add drop shadows to the wordmark.
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+
+
+</body></html>
